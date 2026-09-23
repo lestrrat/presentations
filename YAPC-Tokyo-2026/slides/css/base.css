@@ -1,0 +1,260 @@
+/* 暗い背景のキーノートテーマ。色はここだけ触ればよい。
+   peitho preview はスライドを shadow root に載せるので :root には書かない */
+.peitho-slide {
+  --bg: #191714;
+  --bg-glow: #2a251d;
+  --ink: #f3eee4;
+  --body: #c5bcaa;
+  --rule: #7a6e5b;
+  --accent: #e0a45f;
+  --frame: #3b352b;
+
+  width: var(--peitho-canvas-width, 1280px);
+  height: var(--peitho-canvas-height, 720px);
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 72px 96px;
+  background: var(--bg);
+  background-image: radial-gradient(
+    120% 90% at 50% 0%,
+    var(--bg-glow) 0%,
+    var(--bg) 62%
+  );
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic Medium",
+    "Meiryo", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* 見出しは中央、本文は左。幅を固定しないと本文の左端がスライドごとにずれる */
+.keynote-inner {
+  width: 960px;
+  max-width: 960px;
+  text-align: center;
+}
+
+.keynote h1 {
+  margin: 0;
+  font-size: 54px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+.keynote-statement h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 1px;
+  margin: 36px auto 0;
+  background: var(--rule);
+}
+
+.keynote-cover h1 {
+  font-size: 72px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+}
+
+.keynote-body {
+  margin-top: 36px;
+  text-align: left;
+}
+
+/* 画像スライド。見出しを小さくして残りを画像に渡す */
+.keynote-visual .keynote-inner {
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.keynote-visual h1 {
+  flex: 0 0 auto;
+  font-size: 40px;
+  line-height: 1.35;
+}
+
+.keynote-figure {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin-top: 28px;
+}
+
+.slot-image {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.slot-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 1px solid var(--frame);
+}
+
+/* 写真だけのスライド。余白なしで画面いっぱいに敷く（比率が合わない分は切り取る） */
+.keynote-photo {
+  padding: 0;
+}
+
+.keynote-photo .slot-image img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  border: 0;
+}
+
+/* ほぼ正方形のスクリーンショットは切り取らず全体を見せる */
+[data-slide-key="last-yapc"] .slot-image img,
+[data-slide-key="nemuru-baka"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 32px = 24pt。peitho lint がこれ未満を警告する */
+.slot-body {
+  font-size: 32px;
+  line-height: 1.8;
+  color: var(--body);
+  line-break: strict;
+  word-break: auto-phrase;
+}
+
+.slot-body p {
+  margin: 0 0 20px;
+}
+
+.slot-body p:last-child {
+  margin-bottom: 0;
+}
+
+.slot-body ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: block;
+}
+
+.slot-body li {
+  margin: 0 0 14px;
+  padding-left: 28px;
+  position: relative;
+}
+
+.slot-body li:last-child {
+  margin-bottom: 0;
+}
+
+/* 入れ子のリストは親の下に段下げで並べる */
+.slot-body li ul {
+  display: block;
+  margin-top: 8px;
+  padding-left: 12px;
+}
+
+.slot-body li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.82em;
+  width: 10px;
+  height: 1px;
+  background: var(--rule);
+}
+
+/* 見出しまで左に寄せるスライド。本文は既定で左寄せなので、
+   ここに key を足すと見出しと罫線が左端に移る。
+   レイアウトは statement のまま使えるので {"layout":...} のピンは要らない */
+[data-slide-key="coding-for-fun"] h1 {
+  text-align: left;
+}
+
+/* 見出し下の罫線も左端に寄せる */
+[data-slide-key="coding-for-fun"] h1::after {
+  margin-left: 0;
+}
+
+/* プロフィール（写真が左、見出しと本文が右）。
+   自己紹介は行数が多いので余白を詰める。文字サイズは lint の下限 32px のまま */
+.keynote-profile {
+  padding: 56px 64px;
+  gap: 48px;
+  align-items: stretch;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.keynote-portrait {
+  flex: 0 0 300px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.keynote-portrait .slot-image {
+  height: auto;
+}
+
+.keynote-portrait img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: cover;
+  border: 1px solid var(--frame);
+  border-radius: 24px;
+}
+
+/* 見出しは常に同じ高さに置く。本文の行数で上下に動かさない */
+.keynote-profile-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 48px;
+}
+
+.keynote-profile h1 {
+  font-size: 48px;
+}
+
+.keynote-profile h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 1px;
+  margin: 20px 0 0;
+  background: var(--rule);
+}
+
+.keynote-profile .keynote-body {
+  margin-top: 20px;
+}
+
+.keynote-profile .slot-body {
+  line-height: 1.45;
+}
+
+.keynote-profile .slot-body ul {
+  display: block;
+}
+
+.keynote-profile .slot-body li {
+  margin-bottom: 6px;
+}
+
+/* 一番のパンチライン。中央で一枚絵にする */
+[data-slide-key="title"] h1 {
+  font-size: 64px;
+  color: var(--accent);
+}
