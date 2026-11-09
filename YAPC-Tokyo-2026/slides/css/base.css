@@ -370,3 +370,30 @@
 .keynote-photo[data-slide-key="mercari-dev-videos"] .slot-image img {
   object-fit: contain;
 }
+
+/* 2行の見出し。本文の行も見出しと同じ大きさ・色で中央に置く */
+[data-slide-key="hundred-careers"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="hundred-careers"] h1 {
+  font-size: 96px;
+}
+
+[data-slide-key="hundred-careers"] h1::after {
+  display: none;
+}
+
+[data-slide-key="hundred-careers"] .keynote-body {
+  margin-top: 0;
+  text-align: center;
+}
+
+[data-slide-key="hundred-careers"] .slot-body p {
+  font-size: 96px;
+  line-height: 1.45;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}

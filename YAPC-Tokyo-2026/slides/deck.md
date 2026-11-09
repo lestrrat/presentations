@@ -96,6 +96,13 @@ YAPCにご来場の皆様、こんにちは！
 -->
 ---
 
+<!-- {"key":"hundred-careers"} -->
+# 100人いれば
+
+100通りのキャリア
+
+---
+
 <!-- {"key":"curiosity-into-action"} -->
 # 知的好奇心を持つ→行動力
 
@@ -116,13 +123,13 @@ YAPCにご来場の皆様、こんにちは！
 
 ---
 
-<!-- {"key":"wobbling-plate"} -->
-![](img/wobbling_plate.gif)
+<!-- {"key":"feynman-quote"} -->
+![](img/feynman-quote.png)
 
 ---
 
-<!-- {"key":"feynman-quote"} -->
-![](img/feynman-quote.png)
+<!-- {"key":"wobbling-plate"} -->
+![](img/wobbling_plate.gif)
 
 ---
 
@@ -139,17 +146,6 @@ YAPCにご来場の皆様、こんにちは！
 
 私がそれなりのキャリアを進んでこれたのはそういうことの積み重ねのおかげなのではないかと思っています。
 -->
-
----
-
-<!-- {"key":"seneca-quote"} -->
-![](img/seneca-quote.png)
-
-<!-- 小セネカ。皇帝ネロの家庭教師として知られる人ですね -->
----
-
-<!-- {"key":"disney-quote"} -->
-![](img/disney-quote.png)
 
 ---
 
@@ -198,8 +194,43 @@ Jesse Vicent? Leon Brocard? circa 2006
 
 ---
 
+<!-- {"key":"overlooking-community"} -->
+![](img/overlooking-community.png)
+
+---
+
+<!-- {"key":"oss-lessons"} -->
+![](img/oss-lessons.png)
+
+---
+
 <!-- {"key":"percol-to-peco"} -->
 ![](img/percol_to_peco.gif)
+
+---
+
+<!-- {"key":"writing"} -->
+# 執筆
+
+---
+
+<!-- {"key":"books"} -->
+![](img/books-collage.png)
+
+---
+
+<!-- {"key":"fujiko-books"} -->
+![](img/PXL_20261106_002548650.jpg)
+
+---
+
+<!-- {"key":"nikkiengine"} -->
+![](img/nikkiengine.jpg)
+
+---
+
+<!-- {"key":"3dp-collage"} -->
+![](img/3dp-collage.png)
 
 ---
 
@@ -266,31 +297,6 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 ---
 
-<!-- {"key":"writing"} -->
-# 執筆
-
----
-
-<!-- {"key":"fujiko-books"} -->
-![](img/PXL_20261106_002548650.jpg)
-
----
-
-<!-- {"key":"nikkiengine"} -->
-![](img/nikkiengine.jpg)
-
----
-
-<!-- {"key":"books"} -->
-![](img/books-collage.png)
-
----
-
-<!-- {"key":"3dp-collage"} -->
-![](img/3dp-collage.png)
-
----
-
 <!-- {"key":"videos"} -->
 # 動画
 
@@ -318,6 +324,11 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 <!-- {"key":"world-movement"} -->
 ![](img/world_movement.png)
+
+---
+
+<!-- {"key":"spur-gear-step-by-step"} -->
+![](img/spur_gear_step_by_step.gif)
 
 ---
 
