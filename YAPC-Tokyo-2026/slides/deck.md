@@ -67,13 +67,13 @@ YAPCにご来場の皆様、こんにちは！
 
 ---
 
-<!-- {"key":"3dp-jungle"} -->
-![](img/screenshot-20261102.png)
+<!-- {"key":"yapcasia-staff"} -->
+![](img/889_large.jpg)
 
 ---
 
-<!-- {"key":"yapcasia-staff"} -->
-![](img/889_large.jpg)
+<!-- {"key":"career"} -->
+# キャリア
 
 ---
 
@@ -194,8 +194,13 @@ Jesse Vicent? Leon Brocard? circa 2006
 
 ---
 
+<!-- {"key":"oss"} -->
+# OSS
+
+---
+
 <!-- {"key":"overlooking-community"} -->
-![](img/overlooking-community.png)
+![](img/community.png)
 
 ---
 
@@ -210,12 +215,7 @@ Jesse Vicent? Leon Brocard? circa 2006
 ---
 
 <!-- {"key":"writing"} -->
-# 執筆
-
----
-
-<!-- {"key":"books"} -->
-![](img/books-collage.png)
+# 執筆と就職
 
 ---
 
@@ -229,8 +229,18 @@ Jesse Vicent? Leon Brocard? circa 2006
 
 ---
 
-<!-- {"key":"3dp-collage"} -->
-![](img/3dp-collage.png)
+<!-- {"key":"books"} -->
+![](img/books-collage.png)
+
+---
+
+<!-- {"key":"3dp-jungle"} -->
+![](img/screenshot-20261102.png)
+
+---
+
+<!-- {"key":"netapp-sunnyvale"} -->
+![Netapp Sunnyvale CA](img/netapp-sunnyvale.jpg)
 
 ---
 
@@ -317,18 +327,38 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 ---
 
-<!-- {"key":"mercari-dev-videos"} -->
-![](img/screenshot-20261106-101350.png)
+<!-- {"key":"life-is-connected"} -->
+# 人生はつながっている
 
 ---
 
-<!-- {"key":"world-movement"} -->
-![](img/world_movement.png)
+<!-- {"key":"world-map-two-pose-faces"} -->
+![](img/world_map_two_pose_faces.gif)
+
+---
+
+<!-- {"key":"expatriate"} -->
+![](img/expatriate.png)
+
+---
+
+<!-- {"key":"hydration-break"} -->
+# 🍵 Hydration Break
 
 ---
 
 <!-- {"key":"spur-gear-step-by-step"} -->
 ![](img/spur_gear_step_by_step.gif)
+
+---
+
+<!-- {"key":"kodansha-9784062933650"} -->
+![](img/kodansha-9784062933650.jpg)
+
+---
+
+<!-- {"key":"sign-song"} -->
+![](img/sign_song_head_smoothed_preview.gif)
 
 ---
 
@@ -364,3 +394,13 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 ![YAPC Collage](img/yapc-collage.jpg)
 
 <!-- そして、もし皆さんが「こういったカンファレンスの火を絶やすのは惜しい」「こういったカンファレンスを運営するのってどれくらい大変なんだろう、やれるのかな」という疑問や好奇心を持ったならば、ぜひ何らかの形で行動を起こしてみてください。YAPCという形でなくてもいいでしょう。知的好奇心、そこからの行動。きっとまたそこから生まれる何かがあると思います。 -->
+
+---
+
+<!-- {"key":"thank-you"} -->
+# Thank you!
+
+---
+
+<!-- {"key":"blank"} -->
+![](img/black.png)

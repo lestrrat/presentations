@@ -366,11 +366,6 @@
   object-fit: contain;
 }
 
-/* ほぼ正方形のスクリーンショット。切り取らず全体を収める */
-.keynote-photo[data-slide-key="mercari-dev-videos"] .slot-image img {
-  object-fit: contain;
-}
-
 /* 2行の見出し。本文の行も見出しと同じ大きさ・色で中央に置く */
 [data-slide-key="hundred-careers"] .keynote-inner {
   width: 1088px;
@@ -396,4 +391,68 @@
   font-weight: 700;
   letter-spacing: 0.02em;
   color: var(--ink);
+}
+
+/* 英語の長い見出し。枠を広げて1行に収める */
+[data-slide-key="hydration-break"] .keynote-inner {
+  width: 1088px;
+  max-width: 1088px;
+}
+
+[data-slide-key="hydration-break"] h1 {
+  font-size: 104px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* CC BY-SA 3.0 の写真。ライセンスの条件として作者名・ライセンス・出典を画面に出す */
+.keynote-photo[data-slide-key="netapp-sunnyvale"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="netapp-sunnyvale"]::after {
+  content: "Photo: office / Panoramio, CC BY-SA 3.0, via Wikimedia Commons";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 8px 20px;
+  font-size: 32px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: rgba(25, 23, 20, 0.8);
+}
+
+/* 手話アニメーションの下に出す断り書き */
+.keynote-photo[data-slide-key="sign-song"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="sign-song"]::after {
+  content: "※手話内容は多分間違ってます";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 20px;
+  text-align: center;
+  font-size: 40px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: rgba(25, 23, 20, 0.8);
+}
+
+/* 縦長の書影。切り取らず全体を収める */
+.keynote-photo[data-slide-key="kodansha-9784062933650"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 3:1の横長の画像。切り取らず全体を収める */
+.keynote-photo[data-slide-key="expatriate"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 10文字の見出し。144pxだと2行になるので、1行に収まる大きさにする */
+[data-slide-key="life-is-connected"] h1 {
+  font-size: 88px;
+  white-space: nowrap;
 }
