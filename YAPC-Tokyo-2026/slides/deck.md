@@ -76,6 +76,12 @@ YAPCにご来場の皆様、こんにちは！
 
 ---
 
+<!-- {"key":"screenshot-20261122-205447"} -->
+![](img/screenshot-20261122-205447.png)
+
+<!-- 「技術」 -->
+---
+
 <!-- {"key":"the-path-sofar"} -->
 ![](img/the-path-sofar.png)
 
@@ -351,6 +357,16 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 ---
 
+<!-- {"key":"portfolio-diversification"} -->
+![](img/portfolio-diversification.png)
+
+---
+
+<!-- {"key":"multiple-dependencies"} -->
+![](img/multiple-dependencies.png)
+
+---
+
 <!-- {"key":"looking-ahead"} -->
 ![](img/looking-ahead.png)
 
@@ -421,6 +437,21 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 <!-- {"key":"cospa-taipa"} -->
 ![](img/cospa-taipa.png)
+
+---
+
+<!-- {"key":"building-career"} -->
+![](img/building-career.png)
+
+---
+
+<!-- {"key":"be-curious"} -->
+![](img/be-curious.png)
+
+---
+
+<!-- {"key":"saigoni"} -->
+# 最後に
 
 ---
 

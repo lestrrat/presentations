@@ -569,3 +569,28 @@
 .keynote-photo[data-slide-key="planetary-gearbox"] .slot-image img {
   object-fit: contain;
 }
+
+/* ほぼ4:3のスクリーンショット。切り取らず全体を収める */
+.keynote-photo[data-slide-key="screenshot-20261122-205447"] .slot-image img {
+  object-fit: contain;
+}
+
+/* 動画のスクリーンショットの題名「おまえらのBBQは間違ってる」を、右から矢印で指す */
+.keynote-photo[data-slide-key="screenshot-20261122-205447"] {
+  position: relative;
+}
+
+.keynote-photo[data-slide-key="screenshot-20261122-205447"]::after {
+  content: "← 技術";
+  position: absolute;
+  left: 800px;
+  top: 215px;
+  padding: 4px 20px;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #c0392b;
+  background: #fff;
+  border: 6px solid #c0392b;
+  border-radius: 12px;
+}
