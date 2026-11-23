@@ -2,11 +2,8 @@
 breaks: true
 ---
 
-<!-- {"key":"talk-title"} -->
-# キャリアについてひとつだけ伝えるなら
-
-YAPC::Japan 2026
-牧大輔 (lestrrat)
+<!-- {"key":"blank-start"} -->
+![](img/black.png)
 
 ---
 
@@ -49,6 +46,8 @@ YAPCにご来場の皆様、こんにちは！
 
 <!-- {"key":"mercari-gears-popup"} -->
 ![](img/mercari-gears-popup.png)
+
+![](img/PXL_20261118_090711918.PORTRAIT.ORIGINAL.jpg)
 
 ---
 
@@ -96,10 +95,48 @@ YAPCにご来場の皆様、こんにちは！
 -->
 ---
 
+<!-- {"key":"talk-title"} -->
+# キャリアについてひとつだけ伝えるなら
+
+YAPC::Japan 2026
+牧大輔 (lestrrat)
+
+---
+
+<!-- {"key":"survivorship-bias"} -->
+![生存者バイアス](img/survivorship-bias.svg)
+
+---
+
 <!-- {"key":"hundred-careers"} -->
 # 100人いれば
 
 100通りのキャリア
+
+---
+
+<!-- {"key":"gemini-generated"} -->
+![](img/Gemini_Generated_Image_8sxurm8sxurm8sxu.jpg)
+
+---
+
+<!-- {"key":"calligraphy"} -->
+![](img/calligraphy.png)
+
+---
+
+<!-- {"key":"jobs-quote"} -->
+![](img/jobs-quote.png)
+
+---
+
+<!-- {"key":"wobbling-plate"} -->
+![](img/wobbling_plate.gif)
+
+---
+
+<!-- {"key":"feynman-quote"} -->
+![](img/feynman-quote.png)
 
 ---
 
@@ -111,26 +148,6 @@ YAPCにご来場の皆様、こんにちは！
 
 これは何も最近の話ではなく、古今の知識人も掲げている普遍的なテーマですね。
 -->
----
-
-<!-- {"key":"jobs-quote"} -->
-![](img/jobs-quote.png)
-
----
-
-<!-- {"key":"calligraphy"} -->
-![](img/calligraphy.png)
-
----
-
-<!-- {"key":"feynman-quote"} -->
-![](img/feynman-quote.png)
-
----
-
-<!-- {"key":"wobbling-plate"} -->
-![](img/wobbling_plate.gif)
-
 ---
 
 <!-- {"key":"goethe-quote"} -->
@@ -194,26 +211,6 @@ Jesse Vicent? Leon Brocard? circa 2006
 
 ---
 
-<!-- {"key":"oss"} -->
-# OSS
-
----
-
-<!-- {"key":"overlooking-community"} -->
-![](img/community.png)
-
----
-
-<!-- {"key":"oss-lessons"} -->
-![](img/oss-lessons.png)
-
----
-
-<!-- {"key":"percol-to-peco"} -->
-![](img/percol_to_peco.gif)
-
----
-
 <!-- {"key":"writing"} -->
 # 執筆と就職
 
@@ -224,8 +221,15 @@ Jesse Vicent? Leon Brocard? circa 2006
 
 ---
 
+<!-- {"key":"communication"} -->
+![](img/communication.png)
+
+---
+
 <!-- {"key":"nikkiengine"} -->
-![](img/nikkiengine.jpg)
+![](img/screenshot-20261121-153353.png)
+
+![](img/screenshot-20261121-153553.png)
 
 ---
 
@@ -244,8 +248,18 @@ Jesse Vicent? Leon Brocard? circa 2006
 
 ---
 
-<!-- {"key":"events"} -->
-# イベント
+<!-- {"key":"manga-to-job"} -->
+![](img/manga-to-job.png)
+
+---
+
+<!-- {"key":"screenshot-20261121-160212"} -->
+![](img/screenshot-20261121-160212.png)
+
+---
+
+<!-- {"key":"hydration-break"} -->
+# 🍵 Hydration Break
 
 ---
 
@@ -307,18 +321,18 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 ---
 
-<!-- {"key":"videos"} -->
-# 動画
-
----
-
 <!-- {"key":"onto-youtube"} -->
-![](img/onto_youtube.png)
+![](img/onto-youtube.png)
 
 ---
 
 <!-- {"key":"builderscon-videos"} -->
 ![](img/screenshot-20261106-101055.png)
+
+---
+
+<!-- {"key":"pandemic"} -->
+![](img/pandemic.png)
 
 ---
 
@@ -332,23 +346,38 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 ---
 
-<!-- {"key":"world-map-two-pose-faces"} -->
-![](img/world_map_two_pose_faces.gif)
+<!-- {"key":"career-graph"} -->
+![](img/career-graph.png)
 
 ---
 
-<!-- {"key":"expatriate"} -->
-![](img/expatriate.png)
+<!-- {"key":"looking-ahead"} -->
+![](img/looking-ahead.png)
 
 ---
 
-<!-- {"key":"hydration-break"} -->
-# 🍵 Hydration Break
+<!-- {"key":"cooperating-ai"} -->
+![](img/cooperating-ai.png)
+
+---
+
+<!-- {"key":"screenshot-20261123-082701"} -->
+![](img/screenshot-20261123-082701.png)
 
 ---
 
 <!-- {"key":"spur-gear-step-by-step"} -->
 ![](img/spur_gear_step_by_step.gif)
+
+---
+
+<!-- {"key":"ai-model-workflow"} -->
+![](img/ai-model-workflow.png)
+
+---
+
+<!-- {"key":"planetary-gearbox"} -->
+![](img/planetary-gearbox-motion.gif)
 
 ---
 
@@ -388,6 +417,11 @@ YAPCは本当は自分で主催とかをやるつもりなんか最初は全く�
 
 まずこの人と話したい、この人に伝えたいことがある。それを行動に移している時点でアキームというキャラクターの行動は彼の人生において大きな意味を持ちますし、実際に手話という技術を得たあとも、なにがしかの結果につながるでしょう。
 -->
+---
+
+<!-- {"key":"cospa-taipa"} -->
+![](img/cospa-taipa.png)
+
 ---
 
 <!-- {"key":"yapc-collage"} -->
