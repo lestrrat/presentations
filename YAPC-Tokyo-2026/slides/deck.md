@@ -965,7 +965,7 @@ YAPC Japanシリーズは今回で一旦終了ということで、こんな素�
 | Image Generation | ChatGPT |
 | Slide Editing | Claude Code |
 | UI | herdr |
-| Story | Daisuke Maki |
+| Text/Story | Daisuke Maki |
 
 ---
 
