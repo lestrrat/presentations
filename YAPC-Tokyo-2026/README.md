@@ -6,6 +6,7 @@
 
 - `slides/` はスライドのソースです（[peitho](https://github.com/mizzy/peitho) 形式）。
 - `YAPC-Tokyo-2026.pdf` はスライドを PDF に書き出したものです。
+- [HTML 版](https://lestrrat.github.io/slides/yapc-tokyo-2026/)は、スクロールで全スライドを読めます。
 
 ---
 
@@ -16,3 +17,4 @@ The speaker notes are the script for the talk, but the actual talk did not alway
 
 - `slides/` holds the slide source, in [peitho](https://github.com/mizzy/peitho) format.
 - `YAPC-Tokyo-2026.pdf` is a PDF export of the slides.
+- The [HTML version](https://lestrrat.github.io/slides/yapc-tokyo-2026/) lets you scroll through every slide on one page.
